@@ -1,1 +1,1 @@
-Welcome to the google-diff-match-patch wiki!
+https://web.archive.org/web/20160921215834/https://code.google.com/p/google-diff-match-patch/w/list
